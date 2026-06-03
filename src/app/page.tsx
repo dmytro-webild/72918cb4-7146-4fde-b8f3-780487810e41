@@ -206,7 +206,8 @@ export default function LandingPage() {
         name: "message",        placeholder: "Your Message",        rows: 4,
         required: true,
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-office-desk-with-smartphone-medical-mask_23-2148804401.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/young-man-wearing-headphones-using-laptop_23-2148802957.jpg"
+      mediaAnimation="slide-up"
       mediaPosition="left"
       buttonText="Send Message"
     />
