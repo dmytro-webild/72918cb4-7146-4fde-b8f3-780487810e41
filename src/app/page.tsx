@@ -61,7 +61,8 @@ export default function LandingPage() {
         {
           text: "Contact Me",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/businesswoman-analyzing-financial-growth-report-typing-company-strategy-computer-keyboard-executive-manager-working-late-night-marketing-project-startup-office-close-up_482257-74982.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/hero-banner-image-1.jpg"
+      imageAlt="Developer working on a laptop with code on screen"
       mediaAnimation="slide-up"
     />
   </div>
